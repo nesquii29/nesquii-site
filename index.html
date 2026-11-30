@@ -9,6 +9,7 @@
   <link rel="preload" href="./assets/orbit.jpg" as="image">
   <link rel="stylesheet" href="./styles.css">
   <script src="./hero.js" defer></script>
+  <script src="./screenshots.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">К содержимому</a>
@@ -34,6 +35,7 @@
       <h2 id="projects-title">Проекты</h2>
       <div class="project-grid">
         <a class="project-card project-card--memgram project-card--link" href="https://memgram.vercel.app/"
+           target="_blank" rel="noopener"
            aria-labelledby="memgram-title memgram-action" aria-describedby="memgram-description">
           <div class="project-window">
             <div class="project-window-bar" aria-hidden="true"></div>
@@ -70,14 +72,15 @@
         <div>
           <h2 id="memgram-showcase-title">Memgram</h2>
           <p>Место для мемов, которые хочется сохранить или отправить друзьям. Находи новое в ленте, собирай коллекции и делись своими находками.</p>
-          <a class="memgram-showcase-link" href="https://memgram.vercel.app/">Открыть Memgram</a>
+          <a class="memgram-showcase-link" href="https://memgram.vercel.app/" target="_blank" rel="noopener">Открыть Memgram</a>
         </div>
         <img class="memgram-showcase-mark" src="./assets/memgram-mark.png" width="672" height="372" alt="">
       </div>
 
       <div class="memgram-screens">
         <figure class="memgram-screen">
-          <a href="./assets/memgram/feed.jpg" aria-label="Открыть скриншот ленты в полном размере">
+          <a href="./assets/memgram/feed.jpg" target="_blank" rel="noopener" aria-haspopup="dialog"
+             aria-label="Увеличить скриншот ленты">
             <img src="./assets/memgram/feed.jpg" width="1148" height="610" loading="lazy"
                  alt="Лента «Популярные» с вкладками рекомендаций и подписок">
           </a>
@@ -87,7 +90,8 @@
           </figcaption>
         </figure>
         <figure class="memgram-screen">
-          <a href="./assets/memgram/submit.jpg" aria-label="Открыть скриншот формы в полном размере">
+          <a href="./assets/memgram/submit.jpg" target="_blank" rel="noopener" aria-haspopup="dialog"
+             aria-label="Увеличить скриншот формы">
             <img src="./assets/memgram/submit.jpg" width="650" height="549" loading="lazy"
                  alt="Форма «Предложить мем» с загрузкой файла и вкладкой для ссылки">
           </a>
@@ -154,5 +158,15 @@
   <footer class="site-footer shell">
     <a href="#top">К началу</a>
   </footer>
+
+  <dialog class="screenshot-dialog" aria-labelledby="screenshot-title">
+    <div class="screenshot-dialog-bar">
+      <h2 id="screenshot-title"></h2>
+      <form method="dialog">
+        <button type="submit" aria-label="Закрыть скриншот" autofocus>×</button>
+      </form>
+    </div>
+    <div class="screenshot-dialog-image"></div>
+  </dialog>
 </body>
 </html>

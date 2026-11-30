@@ -522,6 +522,7 @@ a:focus-visible {
   overflow: hidden;
   border-radius: calc(1rem - 1px) calc(1rem - 1px) 0 0;
   border-bottom: 1px solid #292929;
+  cursor: zoom-in;
 }
 
 .memgram-screen a:hover {
@@ -561,6 +562,75 @@ a:focus-visible {
 
 .memgram-features dd {
   margin-inline: 0;
+}
+
+body:has(.screenshot-dialog[open]) {
+  overflow: hidden;
+}
+
+.screenshot-dialog {
+  color-scheme: dark;
+  width: max-content;
+  max-width: calc(100% - 1.5rem);
+  max-height: calc(100% - 1.5rem);
+  padding: 0;
+  border: 1px solid #383838;
+  border-radius: 1rem;
+  background: #080808;
+  color: #f5f5f5;
+  box-shadow: 0 1rem 4rem #0008;
+}
+
+.screenshot-dialog:not([open]) {
+  display: none;
+}
+
+.screenshot-dialog::backdrop {
+  background: #080909d9;
+}
+
+.screenshot-dialog-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: .3rem .4rem .3rem .95rem;
+  border-bottom: 1px solid #262626;
+}
+
+.screenshot-dialog-bar h2 {
+  font-size: 1.0625rem;
+  font-weight: 650;
+}
+
+.screenshot-dialog-bar button {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: .55rem;
+  background: transparent;
+  color: inherit;
+  font: 1.8rem/1 var(--display);
+  cursor: pointer;
+}
+
+.screenshot-dialog-bar button:hover {
+  background: #282828;
+}
+
+.screenshot-dialog-bar button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -3px;
+}
+
+.screenshot-dialog-image img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 5rem);
+  max-height: calc(100dvh - 5rem);
+  margin-inline: auto;
 }
 
 .contacts {
