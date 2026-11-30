@@ -248,6 +248,7 @@ a:focus-visible {
   --middle-sheet: #d1c4f2;
   --back-sheet: #b6a9e4;
   --sheet-edge: #a99acd;
+  transition: filter 180ms ease;
 }
 
 .project-card::before,
@@ -306,7 +307,7 @@ a:focus-visible {
   text-decoration: none;
 }
 
-.project-card--link .project-window {
+.project-window {
   transition: border-color 180ms ease, box-shadow 180ms ease, transform 220ms ease;
 }
 
@@ -316,7 +317,7 @@ a:focus-visible {
 }
 
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .project-card--link:hover .project-window {
+  .project-card:hover .project-window {
     transform: perspective(58rem) translateY(-.25rem) rotateX(2deg) rotateY(-1deg);
   }
 }
@@ -344,6 +345,7 @@ a:focus-visible {
 }
 
 .project-cover--vybe {
+  position: relative;
   background:
     radial-gradient(ellipse at 50% 115%, #baaaff, transparent 72%),
     linear-gradient(130deg, #ece8ff, #d9ddff);
@@ -354,6 +356,29 @@ a:focus-visible {
   width: clamp(6.5rem, 24%, 9.5rem);
   height: auto;
   filter: drop-shadow(0 .45rem 1rem #5035a13b);
+}
+
+.project-soon {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #17191d85;
+  color: white;
+  font: 750 clamp(1.8rem, 4vw, 2.75rem)/1 var(--display);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+
+@media (hover: hover) {
+  .project-card--vybe:hover {
+    filter: grayscale(1);
+  }
+
+  .project-card--vybe:hover .project-soon {
+    opacity: 1;
+  }
 }
 
 .project-copy {
@@ -495,7 +520,9 @@ a:focus-visible {
   }
 
   .hero-link,
-  .project-card--link .project-window,
+  .project-window,
+  .project-card--vybe,
+  .project-soon,
   .project-action {
     transition: none;
   }
