@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nesquii — личный сайт, проекты и ссылки на профили.">
+  <meta name="theme-color" content="#f6f6f2">
+  <title>Nesquii — личный сайт</title>
+  <link rel="preload" href="./assets/orbit.jpg" as="image">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./hero.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+
+  <header class="site-header shell" id="top">
+    <nav class="site-nav" aria-label="Разделы сайта">
+      <a href="#projects">Проекты</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main class="shell" id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">Nesquii</h1>
+        <p>Личный сайт, проекты и контакты</p>
+        <a class="hero-link" href="#projects">Смотреть проекты</a>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Проекты</h2>
+      <div class="project-grid">
+        <a class="project-card project-card--memgram project-card--link" href="https://memgram.vercel.app/"
+           aria-labelledby="memgram-title memgram-action" aria-describedby="memgram-description">
+          <div class="project-window">
+            <div class="project-window-bar" aria-hidden="true"></div>
+            <div class="project-cover project-cover--memgram" aria-hidden="true">
+              <img class="memgram-mark" src="./assets/memgram-mark.png" width="672" height="372" alt="">
+            </div>
+            <div class="project-copy">
+              <h3 id="memgram-title">Memgram</h3>
+              <p id="memgram-description">Площадка, где можно делиться мемами и собирать их в коллекции.</p>
+              <span class="project-action" id="memgram-action">Открыть сайт</span>
+            </div>
+          </div>
+        </a>
+
+        <article class="project-card project-card--vybe">
+          <div class="project-window">
+            <div class="project-window-bar" aria-hidden="true"></div>
+            <div class="project-cover project-cover--vybe" aria-hidden="true">
+              <img class="vybe-mark" src="./assets/vybe-mark.svg" width="485" height="402" alt="">
+            </div>
+            <div class="project-copy">
+              <h3>VYBE</h3>
+              <p>Музыкальный сервис для совместного прослушивания.</p>
+              <span class="project-status">В разработке</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contacts section" id="contacts" aria-labelledby="contacts-title">
+      <h2 id="contacts-title">Где меня найти</h2>
+      <ul class="profile-list">
+        <li>
+          <a class="profile" href="https://github.com/nesquii29">
+            <span class="profile-icon"><img src="./assets/icons/github.svg" width="20" height="20" alt=""></span>
+            GitHub
+          </a>
+        </li>
+        <li>
+          <a class="profile" href="https://t.me/nkrasnovv">
+            <span class="profile-icon"><img src="./assets/icons/telegram.svg" width="20" height="20" alt=""></span>
+            Telegram
+          </a>
+        </li>
+        <li>
+          <a class="profile" href="https://www.instagram.com/lidiciah.ae/">
+            <span class="profile-icon"><img src="./assets/icons/instagram.svg" width="20" height="20" alt=""></span>
+            Instagram
+          </a>
+        </li>
+        <li>
+          <a class="profile" href="mailto:nkrasnov129@gmail.com">
+            <span class="profile-icon"><img src="./assets/icons/gmail.svg" width="20" height="20" alt=""></span>
+            Gmail
+          </a>
+        </li>
+        <li>
+          <a class="profile" href="https://vk.ru/nkrasnovv">
+            <span class="profile-icon"><img src="./assets/icons/vk.svg" width="20" height="20" alt=""></span>
+            VK
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <a href="#top">К началу</a>
+  </footer>
+</body>
+</html>
