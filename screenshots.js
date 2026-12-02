@@ -5,7 +5,7 @@ if (typeof screenshotDialog.showModal === 'function') {
   const imageFrame = screenshotDialog.querySelector('.screenshot-dialog-image');
   let sourceLink;
 
-  for (const link of document.querySelectorAll('.memgram-screen a')) {
+  for (const link of document.querySelectorAll('.showcase-screen a')) {
     link.addEventListener('click', (event) => {
       if (event.defaultPrevented || event.button !== 0 ||
           event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

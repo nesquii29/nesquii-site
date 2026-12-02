@@ -267,6 +267,14 @@ a:focus-visible {
   transition: filter 180ms ease;
 }
 
+.project-card--habit {
+  --window-bar: #e9f6ff;
+  --window-divider: #cbdde9;
+  --middle-sheet: #ceeaff;
+  --back-sheet: #a9ccea;
+  --sheet-edge: #90b4d7;
+}
+
 .project-card::before,
 .project-card::after {
   position: absolute;
@@ -367,6 +375,38 @@ a:focus-visible {
     linear-gradient(130deg, #ece8ff, #d9ddff);
 }
 
+.project-cover--habit {
+  background:
+    radial-gradient(#47789e40 1px, transparent 1px) center / 12px 12px,
+    linear-gradient(125deg, #e4f4ff 8%, #a9dafe 64%, #eee6ff);
+}
+
+.habit-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5%;
+  width: 5rem;
+  aspect-ratio: 1;
+  border: 1px solid #fff9;
+  border-radius: 30%;
+  background: #d60073;
+  box-shadow: inset 0 1px 5px #fff5, 0 .45rem 1.25rem #7b2c672f;
+  transform: rotate(-5deg);
+}
+
+.habit-mark i {
+  width: 8%;
+  height: 32%;
+  border-radius: 1rem;
+  background: #fff;
+  transform: skew(-12deg);
+}
+
+.habit-mark i:nth-child(2) {
+  height: 54%;
+}
+
 .vybe-mark {
   display: block;
   width: clamp(6.5rem, 24%, 9.5rem);
@@ -436,39 +476,86 @@ a:focus-visible {
   color: white;
 }
 
+.project-card--habit .project-action {
+  background: #ffeaf5;
+  color: #a00056;
+}
+
+.project-card--habit:hover .project-action,
+.project-card--habit:focus-visible .project-action {
+  background: #a00056;
+  color: #fff;
+}
+
 .project-status {
   background: #f0edf8;
   color: #51436f;
 }
 
-.memgram-showcase {
-  color-scheme: dark;
+.project-showcase {
   padding: clamp(1.15rem, 4.8vw, 4rem);
-  border: 1px solid #242424;
+  border: 1px solid var(--showcase-border);
   border-radius: 1.65rem;
+}
+
+.memgram-showcase {
+  --showcase-border: #242424;
+  --showcase-divider: #262626;
+  --showcase-muted: #b5b5b5;
+  --showcase-link: #f5f5f5;
+  --showcase-link-ink: #111;
+  --showcase-link-hover: #d9d9d9;
+  --showcase-focus: #fff;
+  --showcase-screen: #111;
+  --showcase-screen-border: #292929;
+  color-scheme: dark;
   background: #050505;
   color: #f5f5f5;
 }
 
-.memgram-showcase-intro {
+.habit-showcase {
+  --showcase-border: #ffffffef;
+  --showcase-divider: #38556c35;
+  --showcase-muted: #38556c;
+  --showcase-link: #d60073;
+  --showcase-link-ink: #fff;
+  --showcase-link-hover: #a00056;
+  --showcase-focus: #a00056;
+  --showcase-screen: linear-gradient(140deg, #ffffffef, #ffffffac);
+  --showcase-screen-border: #ffffffef;
+  background:
+    radial-gradient(ellipse at 87% 14%, #fff5fb, transparent 43%),
+    radial-gradient(ellipse at 16% 12%, #f7fdff, transparent 40%),
+    linear-gradient(125deg, #d4edff, #a9dbff 61%, #e0e6ff);
+  color: #142c46;
+  box-shadow: var(--glass-rim), 0 .55rem 1.5rem #2754771a;
+}
+
+.showcase-intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(5rem, .43fr);
   align-items: center;
   gap: 1.5rem;
   padding-bottom: clamp(1.8rem, 4vw, 3.25rem);
-  border-bottom: 1px solid #262626;
+  border-bottom: 1px solid var(--showcase-divider);
 }
 
-.memgram-showcase h2 {
+.project-showcase h2 {
   font-size: clamp(2.75rem, 8vw, 7rem);
   font-weight: 650;
   text-wrap: initial;
 }
 
-.memgram-showcase-intro p {
+.habit-showcase h2 {
+  font-size: clamp(2.3rem, 6vw, 5.75rem);
+  font-weight: 750;
+  text-wrap: balance;
+}
+
+.showcase-intro p {
   max-width: 35rem;
   margin-top: .9rem;
-  color: #b5b5b5;
+  color: var(--showcase-muted);
   font-size: clamp(1rem, 1.7vw, 1.2rem);
   text-wrap: pretty;
 }
@@ -481,86 +568,101 @@ a:focus-visible {
   transform: rotate(-10deg);
 }
 
-.memgram-showcase-link {
+.habit-showcase-mark {
+  width: clamp(5rem, 14vw, 9.5rem);
+  justify-self: end;
+}
+
+.showcase-link {
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
   margin-top: 1.4rem;
   padding: .55rem 1rem;
   border-radius: .8rem;
-  background: #f5f5f5;
-  color: #111;
+  background: var(--showcase-link);
+  color: var(--showcase-link-ink);
   font-weight: 650;
   text-decoration: none;
 }
 
-.memgram-showcase-link:hover {
-  background: #d9d9d9;
+.showcase-link:hover {
+  background: var(--showcase-link-hover);
 }
 
-.memgram-showcase a:focus-visible {
-  outline-color: #fff;
+.project-showcase a:focus-visible {
+  outline-color: var(--showcase-focus);
 }
 
-.memgram-screens {
+.showcase-screens {
   display: grid;
   grid-template-columns: minmax(0, 1.59fr) minmax(0, 1fr);
   gap: .9rem;
   margin-top: clamp(1.35rem, 3.5vw, 2.6rem);
 }
 
-.memgram-screen {
-  min-width: 0;
-  margin: 0;
-  border: 1px solid #292929;
-  border-radius: 1rem;
-  background: #111;
+.habit-showcase .showcase-screens {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.memgram-screen a {
+.showcase-screen {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--showcase-screen-border);
+  border-radius: 1rem;
+  background: var(--showcase-screen);
+}
+
+.showcase-screen a {
   display: block;
   overflow: hidden;
   border-radius: calc(1rem - 1px) calc(1rem - 1px) 0 0;
-  border-bottom: 1px solid #292929;
+  border-bottom: 1px solid var(--showcase-divider);
   cursor: zoom-in;
 }
 
-.memgram-screen a:hover {
-  border-color: #777;
+.showcase-screen a:hover {
+  border-color: var(--showcase-muted);
 }
 
-.memgram-screen img {
+.showcase-screen img {
   display: block;
   width: 100%;
   height: auto;
 }
 
-.memgram-screen figcaption {
+.habit-showcase .showcase-screen img {
+  aspect-ratio: 1280 / 841;
+  object-fit: cover;
+  object-position: top;
+}
+
+.showcase-screen figcaption {
   padding: .9rem 1rem 1rem;
 }
 
-.memgram-screen h3,
-.memgram-features dt {
+.showcase-screen h3,
+.showcase-features dt {
   font-size: 1.0625rem;
   font-weight: 650;
 }
 
-.memgram-screen p,
-.memgram-features dd {
+.showcase-screen p,
+.showcase-features dd {
   margin-top: .28rem;
-  color: #b5b5b5;
+  color: var(--showcase-muted);
 }
 
-.memgram-features {
+.showcase-features {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.1rem 1.65rem;
   margin: clamp(1.45rem, 3vw, 2.4rem) 0 0;
   padding-top: 1.15rem;
-  border-top: 1px solid #262626;
+  border-top: 1px solid var(--showcase-divider);
 }
 
-.memgram-features dd {
+.showcase-features dd {
   margin-inline: 0;
 }
 
@@ -705,6 +807,12 @@ body:has(.screenshot-dialog[open]) {
   font-size: .9rem;
 }
 
+@media (min-width: 62rem) {
+  .project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 40rem) {
   .site-header {
     min-height: 4.4rem;
@@ -728,21 +836,23 @@ body:has(.screenshot-dialog[open]) {
   }
 
   .project-grid,
-  .memgram-screens,
-  .memgram-features,
+  .showcase-screens,
+  .habit-showcase .showcase-screens,
+  .showcase-features,
   .contacts {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .memgram-showcase-intro {
+  .showcase-intro {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .memgram-showcase-mark {
+  .memgram-showcase-mark,
+  .habit-showcase-mark {
     display: none;
   }
 
-  .memgram-screen:nth-child(2) img {
+  .memgram-showcase .showcase-screen:nth-child(2) img {
     max-height: 21rem;
     object-fit: contain;
     background: #000;

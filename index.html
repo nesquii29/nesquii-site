@@ -18,6 +18,7 @@
     <nav class="site-nav" aria-label="Разделы сайта">
       <a href="#projects">Проекты</a>
       <a href="#memgram">Memgram</a>
+      <a href="#habit-tracker">Трекер</a>
       <a href="#contacts">Контакты</a>
     </nav>
   </header>
@@ -50,6 +51,22 @@
           </div>
         </a>
 
+        <a class="project-card project-card--habit project-card--link" href="https://github.com/nesquii29/habit-tracker"
+           target="_blank" rel="noopener"
+           aria-labelledby="habit-title habit-action" aria-describedby="habit-description">
+          <div class="project-window">
+            <div class="project-window-bar" aria-hidden="true"></div>
+            <div class="project-cover project-cover--habit" aria-hidden="true">
+              <span class="habit-mark"><i></i><i></i><i></i></span>
+            </div>
+            <div class="project-copy">
+              <h3 id="habit-title">Трекер привычек</h3>
+              <p id="habit-description">Локальный трекер воды, учёбы и заметок для macOS.</p>
+              <span class="project-action" id="habit-action">Открыть на GitHub</span>
+            </div>
+          </div>
+        </a>
+
         <article class="project-card project-card--vybe">
           <div class="project-window">
             <div class="project-window-bar" aria-hidden="true"></div>
@@ -67,18 +84,18 @@
       </div>
     </section>
 
-    <section class="memgram-showcase section" id="memgram" aria-labelledby="memgram-showcase-title">
-      <div class="memgram-showcase-intro">
+    <section class="project-showcase memgram-showcase section" id="memgram" aria-labelledby="memgram-showcase-title">
+      <div class="showcase-intro">
         <div>
           <h2 id="memgram-showcase-title">Memgram</h2>
           <p>Место для мемов, которые хочется сохранить или отправить друзьям. Находи новое в ленте, собирай коллекции и делись своими находками.</p>
-          <a class="memgram-showcase-link" href="https://memgram.vercel.app/" target="_blank" rel="noopener">Открыть Memgram</a>
+          <a class="showcase-link" href="https://memgram.vercel.app/" target="_blank" rel="noopener">Открыть Memgram</a>
         </div>
         <img class="memgram-showcase-mark" src="./assets/memgram-mark.png" width="672" height="372" alt="">
       </div>
 
-      <div class="memgram-screens">
-        <figure class="memgram-screen">
+      <div class="showcase-screens">
+        <figure class="showcase-screen">
           <a href="./assets/memgram/feed.jpg" target="_blank" rel="noopener" aria-haspopup="dialog"
              aria-label="Увеличить скриншот ленты">
             <img src="./assets/memgram/feed.jpg" width="1148" height="610" loading="lazy"
@@ -89,7 +106,7 @@
             <p>Рекомендации, популярные мемы и публикации авторов, на которых ты подписан.</p>
           </figcaption>
         </figure>
-        <figure class="memgram-screen">
+        <figure class="showcase-screen">
           <a href="./assets/memgram/submit.jpg" target="_blank" rel="noopener" aria-haspopup="dialog"
              aria-label="Увеличить скриншот формы">
             <img src="./assets/memgram/submit.jpg" width="650" height="549" loading="lazy"
@@ -102,7 +119,7 @@
         </figure>
       </div>
 
-      <dl class="memgram-features">
+      <dl class="showcase-features">
         <div>
           <dt>Поиск по тегам</dt>
           <dd>Находи мемы по названию и выбирай интересные темы.</dd>
@@ -114,6 +131,57 @@
         <div>
           <dt>Реакции и комментарии</dt>
           <dd>Ставь лайки, обсуждай посты и делись ссылками на мемы.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="project-showcase habit-showcase section" id="habit-tracker" aria-labelledby="habit-showcase-title">
+      <div class="showcase-intro">
+        <div>
+          <h2 id="habit-showcase-title">Трекер привычек</h2>
+          <p>Вода, учёба и заметки на одном экране. Трекер запускается локально на Mac и хранит записи на устройстве.</p>
+          <a class="showcase-link" href="https://github.com/nesquii29/habit-tracker" target="_blank" rel="noopener">Код и инструкция по запуску</a>
+        </div>
+        <span class="habit-mark habit-showcase-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+
+      <div class="showcase-screens">
+        <figure class="showcase-screen">
+          <a href="./assets/habit-tracker/overview.jpg" target="_blank" rel="noopener" aria-haspopup="dialog"
+             aria-label="Увеличить скриншот обзора дня">
+            <img src="./assets/habit-tracker/overview.jpg" width="1280" height="807" loading="lazy"
+                 alt="Обзор дня с карточками воды, учёбы и заметок на демонстрационных данных">
+          </a>
+          <figcaption>
+            <h3>Обзор дня</h3>
+            <p>Записывай выпитую воду и смотри историю на графике за семь дней.</p>
+          </figcaption>
+        </figure>
+        <figure class="showcase-screen">
+          <a href="./assets/habit-tracker/calendar.jpg" target="_blank" rel="noopener" aria-haspopup="dialog"
+             aria-label="Увеличить скриншот календаря">
+            <img src="./assets/habit-tracker/calendar.jpg" width="1280" height="841" loading="lazy"
+                 alt="Календарь на месяц с цветными стикерами и открытой демонстрационной заметкой">
+          </a>
+          <figcaption>
+            <h3>Календарь</h3>
+            <p>Прикрепляй цветные заметки к любому дню и находи их в календаре.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <dl class="showcase-features">
+        <div>
+          <dt>Учёба по темам</dt>
+          <dd>Веди занятия, отмечай изученные темы и записывай время.</dd>
+        </div>
+        <div>
+          <dt>Свои разделы</dt>
+          <dd>Добавляй привычки с отметкой, количеством, временем или заметкой.</dd>
+        </div>
+        <div>
+          <dt>Резервная копия</dt>
+          <dd>Сохраняй и восстанавливай записи через файл JSON в настройках.</dd>
         </div>
       </dl>
     </section>
